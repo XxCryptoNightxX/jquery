@@ -1,3 +1,7 @@
+> Personal fork: see [fork learning notes](FORK-NOTES.md) for a separate, focused example. Upstream documentation follows below.
+
+---
+
 [jQuery](https://jquery.com/) — New Wave JavaScript
 ==================================================
 
